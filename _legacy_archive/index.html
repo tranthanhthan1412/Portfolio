@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Portfolio</title>
+
+    <link rel="stylesheet" href="main.css" />
+    <link rel="stylesheet" href="responsive.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="icon" href="./assets/rocket-icon.ico" type="image/x-icon" />
+  </head>
+  <body>
+    <!---------------------
+             Header 
+     --------------------->
+    <header>
+      <div class="container header__container">
+        <!-- Left column -->
+        <div class="header__column--left">
+          <!--avt-->
+          <div class="header__img"></div>
+
+          <div class="header__content--left">
+            <h2 class="header__title">Trần Thanh Thắng</h2>
+
+            <div class="header__badge_container">
+              <div class="badge">Lập trình web, mobile app</div>
+              <div class="badge">Fullstack developer</div>
+            </div>
+
+            <p>
+              Mong muốn ứng tuyển vị trí <span> Junior Developer </span>
+              trong lĩnh vực phát triển web và mobile
+            </p>
+          </div>
+        </div>
+
+        <!-- Right column -->
+        <div class="header__column--right">
+          <h2 class="header__title">Thông tin liên hệ</h2>
+          <p>
+            Gửi email cho mình tại:
+            <span>tranthanhthang333@gmail.com</span>
+          </p>
+          <p>
+            Gọi cho mình tại:
+            <span>0702149161</span>
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <!---------------------
+           ABOUT ME - Gioi thieu ban than
+     --------------------->
+    <section class="aboutMe__section">
+      <!--  Hinh dong   -->
+      <img src="./assets/rocket-icon.svg" alt="rocket-icon" />
+      <img src="./assets/laptop-icon.svg" alt="laptop-icon" />
+      <!--  Noi dung chinh  -->
+      <div class="aboutMe__container">
+        <div class="aboutMe__content_container">
+          <h1 class="section__title">Giới thiệu bản thân</h1>
+
+          <p class="section__disription">
+            Tôi là sinh viên Khoa Công nghệ Thông tin – Đại học Văn Hiến. Tôi
+            theo đuổi định hướng Front-end | Back-end | Full-stack | Mobile
+            Developer. Tôi tập trung rèn luyện tư duy logic, kỹ năng lập trình
+            và khả năng làm việc trong dự án. Tôi ưu tiên các giải pháp rõ ràng,
+            dễ bảo trì và có tính thực tiễn. Portfolio này là nơi tôi tổng hợp
+            những dự án đã thực hiện trong quá trình học và tự nghiên cứu.
+          </p>
+
+          <div class="CTA">
+            <a
+              href="./assets/CV_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="primaryButton"
+              download
+            >
+              Tải CV
+            </a>
+
+            <a href="#ProjectContainer" class="outlineButton">Xem dự án</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!---------------------
+      Skills - Ky nang
+     --------------------->
+    <section class="skills__section">
+      <div class="container skill__container">
+        <!-- header-->
+        <div class="section__header">
+          <h1 class="section__title">Kỹ năng & chuyên môn</h1>
+
+          <p class="section_description">
+            Là một nhà phát triển website mới vào nghề, tôi đã tích lũy được một
+            số kỹ năng và chuyên môn quan trọng trong quá trình học tập và thực
+            hành. Dưới đây là một số kỹ năng nổi bật của tôi: Framework
+            front-end React và thư viện NextJS, và có kinh nghiệm làm việc với
+            các công nghệ back-end như Node.js và Express.js. Tôi cũng quen
+            thuộc với cơ sở dữ liệu như MongoDB và MySQL. Ngoài ra, tôi có kỹ
+            năng sử dụng các công cụ quản lý phiên bản như Git và GitHub để theo
+            dõi và quản lý mã nguồn của mình.
+          </p>
+        </div>
+        <!-- grid -->
+        <div class="skills__grid_container">
+          <!-- grid item 1 -->
+          <div class="skills__grid_item"></div>
+          <!-- grid item 2 -->
+          <div class="skills__grid_item">
+            <div class="skills__grid_item_header">
+              <div>
+                <img src="./assets/check-icon.svg" alt="check-icon" />
+                <h2>Công cụ & Công nghệ</h2>
+              </div>
+              <p>
+                Thành thạo nhiều công cụ lập trình web hiện đại, có kinh nghiệm
+                xây dựng các ứng dụng web tương tác, thân thiện với người dùng
+                và đam mê viết mã sạch, dễ bảo trì.
+              </p>
+            </div>
+            <!-- skill logos -->
+            <div>
+              <!-- list 1 -->
+              <div class="icons-list-wrapper">
+                <div class="icons-list">
+                  <div class="icon-badges">
+                    <img src="./assets/icons/C.svg" alt="C icon" />
+                    <span>C</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/github.svg" alt="Github icon" />
+                    <span>Github</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/css.svg" alt="Css icon" />
+                    <span>Css</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/java.svg" alt="Java icon" />
+                    <span>Java</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/html.svg" alt="Html icon" />
+                    <span>HTML</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/node-js.svg" alt="node-js icon" />
+                    <span>Node-js</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/JS.svg" alt="Js icon" />
+                    <span>Js</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/react.svg" alt="react icon" />
+                    <span>React</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/nextjs.svg" alt="NextJS icon" />
+                    <span>NextJS</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img
+                      src="./assets/icons/postgresql.svg"
+                      alt="postgresql icon"
+                    />
+                    <span>Postgresql</span>
+                  </div>
+                </div>
+                <div class="icons-list">
+                  <div class="icon-badges">
+                    <img src="./assets/icons/C.svg" alt="C icon" />
+                    <span>C</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/github.svg" alt="Github icon" />
+                    <span>Github</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/css.svg" alt="Css icon" />
+                    <span>Css</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/java.svg" alt="Java icon" />
+                    <span>Java</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/html.svg" alt="Html icon" />
+                    <span>HTML</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/node-js.svg" alt="node-js icon" />
+                    <span>Node-js</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/JS.svg" alt="Js icon" />
+                    <span>Js</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/react.svg" alt="react icon" />
+                    <span>React</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/nextjs.svg" alt="NextJS icon" />
+                    <span>NextJS</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img
+                      src="./assets/icons/postgresql.svg"
+                      alt="postgresql icon"
+                    />
+                    <span>Postgresql</span>
+                  </div>
+              </div>
+              <!-- list 2 -->
+                   <div class="icons-list">
+                  <div class="icon-badges">
+                    <img src="./assets/icons/C.svg" alt="C icon" />
+                    <span>C</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/github.svg" alt="Github icon" />
+                    <span>Github</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/css.svg" alt="Css icon" />
+                    <span>Css</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/java.svg" alt="Java icon" />
+                    <span>Java</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/html.svg" alt="Html icon" />
+                    <span>HTML</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/node-js.svg" alt="node-js icon" />
+                    <span>Node-js</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/JS.svg" alt="Js icon" />
+                    <span>Js</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/react.svg" alt="react icon" />
+                    <span>React</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/nextjs.svg" alt="NextJS icon" />
+                    <span>NextJS</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img
+                      src="./assets/icons/postgresql.svg"
+                      alt="postgresql icon"
+                    />
+                    <span>Postgresql</span>
+                  </div>
+                </div>
+                <div class="icons-list">
+                  <div class="icon-badges">
+                    <img src="./assets/icons/C.svg" alt="C icon" />
+                    <span>C</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/github.svg" alt="Github icon" />
+                    <span>Github</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/css.svg" alt="Css icon" />
+                    <span>Css</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/java.svg" alt="Java icon" />
+                    <span>Java</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/html.svg" alt="Html icon" />
+                    <span>HTML</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/node-js.svg" alt="node-js icon" />
+                    <span>Node-js</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/JS.svg" alt="Js icon" />
+                    <span>Js</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/react.svg" alt="react icon" />
+                    <span>React</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/nextjs.svg" alt="NextJS icon" />
+                    <span>NextJS</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img
+                      src="./assets/icons/postgresql.svg"
+                      alt="postgresql icon"
+                    />
+                    <span>Postgresql</span>
+                  </div>
+              </div>
+
+              <div class="icons-list-wrapper"></div>
+            </div>
+          </div>
+          <!-- grid item 3 -->
+          <div class="skills__gird_item">
+            <div class="skills__grid_item_header">
+              <div>
+                <img src="./assets/check-icon.svg" alt="check-icon" />
+                <h2>Kỹ năng mềm</h2>
+              </div>
+              <p>
+                Kỹ năng giao tiếp tốt, làm việc nhóm hiệu quả, tư duy giải
+                quyết vấn đề và khả năng quản lý thời gian.
+            </div>
+              <div class="softSkills__container">
+                <div class="softSkills_badge">
+                  <p>Kỹ năng giao tiếp tốt</p>
+                  <p>Làm việc nhóm hiệu quả</p>
+                  <p>Tư duy giải quyết vấn đề</p>
+                  <p>Khả năng quản lý thời gian</p>
+                </div>
+
+                <div class="softSkills__book_icons">
+                  <img src="./assets/closed-book.svg" alt="closed-book icon" />
+                  <img src="./assets/closed-book.svg" alt="closed-book icon" />
+                  <img src="./assets/closed-book.svg" alt="closed-book icon" />
+                </div>
+              </div>
+          </div>
+          <!-- grid item 4 -->
+           <div class="skills__grid_item"></div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

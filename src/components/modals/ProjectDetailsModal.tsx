@@ -1,14 +1,14 @@
 import React, { useEffect } from 'react';
 import { X, ExternalLink, Cpu, CheckCircle2, Database, Layout, Server, Sparkles } from 'lucide-react';
-import { Project } from '../types';
-import { GithubIcon } from './Icons';
+import type { Project } from '../../types/portfolio';
+import { GithubIcon } from '../SocialIcons';
 
-interface ProjectModalProps {
+interface ProjectDetailsModalProps {
   project: Project | null;
   onClose: () => void;
 }
 
-export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) => {
+export const ProjectDetailsModal: React.FC<ProjectDetailsModalProps> = ({ project, onClose }) => {
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
@@ -184,7 +184,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
           </div>
         </div>
 
-        {/* Footer Actions */}
+        {/* SiteFooter Actions */}
         <div className="p-4 sm:p-6 border-t border-[#1E293B] bg-[#0B0F17]/70 flex flex-wrap items-center justify-between gap-3">
           <div className="text-xs text-[#64748B] font-mono">
             Mã nguồn đã được rà soát trực tiếp từ GitHub

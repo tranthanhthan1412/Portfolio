@@ -1,6 +1,6 @@
 import React from 'react';
 import { Server, Layout, Database, Wrench, Layers } from 'lucide-react';
-import { portfolioData } from '../data/portfolio';
+import { portfolioData } from '../../data/portfolio';
 
 const categoryIcons = {
   backend: Server,
@@ -9,7 +9,7 @@ const categoryIcons = {
   tools: Wrench,
 };
 
-export const Skills: React.FC = () => {
+export const SkillsSection: React.FC = () => {
   // Only display categories that actually contain items
   const activeSkillCategories = portfolioData.skills.filter(
     (cat) => cat.items && cat.items.length > 0
@@ -57,7 +57,7 @@ export const Skills: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Skills Badges */}
+                  {/* SkillsSection Badges */}
                   <div className="flex flex-wrap gap-2 pt-4">
                     {category.items.map((skill) => (
                       <span

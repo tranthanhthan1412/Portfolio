@@ -1,14 +1,14 @@
 import React, { useEffect } from 'react';
 import { X, ExternalLink, Download, FileText, CheckCircle2 } from 'lucide-react';
 
-interface CvModalProps {
+interface ResumeModalProps {
   isOpen: boolean;
   onClose: () => void;
   cvUrl: string;
   candidateName?: string;
 }
 
-export const CvModal: React.FC<CvModalProps> = ({
+export const ResumeModal: React.FC<ResumeModalProps> = ({
   isOpen,
   onClose,
   cvUrl,
@@ -61,7 +61,7 @@ export const CvModal: React.FC<CvModalProps> = ({
                 </span>
               </div>
               <p className="text-xs font-mono text-[#94A3B8]">
-                CV_Resume.pdf
+                Hồ sơ ứng tuyển (PDF)
               </p>
             </div>
           </div>
@@ -81,7 +81,7 @@ export const CvModal: React.FC<CvModalProps> = ({
 
             <a
               href={cvUrl}
-              download="CV_Resume_TranThanhThang.pdf"
+              download="tran-thanh-thang-resume.pdf"
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#38BDF8] hover:bg-[#38BDF8]/90 text-[#0B0F17] font-semibold text-xs transition-all shadow-md shadow-[#38BDF8]/20"
               title="Tải file PDF về máy"
             >

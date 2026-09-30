@@ -8,12 +8,12 @@ import {
   MessageSquare,
   Music,
 } from 'lucide-react';
-import { portfolioData } from '../data/portfolio';
-import { Project } from '../types';
-import { ProjectModal } from './ProjectModal';
-import { GithubIcon } from './Icons';
+import { portfolioData } from '../../data/portfolio';
+import type { Project } from '../../types/portfolio';
+import { ProjectDetailsModal } from '../modals/ProjectDetailsModal';
+import { GithubIcon } from '../SocialIcons';
 
-export const Projects: React.FC = () => {
+export const ProjectsSection: React.FC = () => {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   const { projects } = portfolioData;
 
@@ -187,7 +187,7 @@ export const Projects: React.FC = () => {
       </div>
 
       {/* Modal Dialog for In-Depth Technical Details */}
-      <ProjectModal
+      <ProjectDetailsModal
         project={selectedProject}
         onClose={() => setSelectedProject(null)}
       />

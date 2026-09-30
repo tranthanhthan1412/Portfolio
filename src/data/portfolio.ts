@@ -1,4 +1,4 @@
-import { PortfolioData } from '../types';
+import type { PortfolioData } from '../types/portfolio';
 
 export const portfolioData: PortfolioData = {
   personal: {
@@ -11,9 +11,9 @@ export const portfolioData: PortfolioData = {
     hometown: 'Bà Rịa – Vũng Tàu',
     personality: 'Hòa đồng, hoạt bát, cầu thị',
     hobbies: ['Âm nhạc', 'Chơi đàn guitar', 'Tìm hiểu kiến trúc web'],
-    avatarUrl: '/assets/avt2.jpg',
+    avatarUrl: '/assets/profile.jpg',
     // Đường dẫn CV: Nút "Xem CV" chỉ hiển thị khi có đường dẫn hợp lệ. Để trống "" nếu muốn ẩn.
-    cvUrl: '/assets/CV_Resume.pdf',
+    cvUrl: '/assets/tran-thanh-thang-resume.pdf',
   },
 
   education: {

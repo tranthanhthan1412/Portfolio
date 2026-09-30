@@ -1,13 +1,13 @@
 import React, { useState } from 'react';
-import { Navbar } from './components/Navbar';
-import { Hero } from './components/Hero';
-import { About } from './components/About';
-import { Skills } from './components/Skills';
-import { Projects } from './components/Projects';
-import { Education } from './components/Education';
-import { Contact } from './components/Contact';
-import { Footer } from './components/Footer';
-import { CvModal } from './components/CvModal';
+import { SiteHeader } from './components/layout/SiteHeader';
+import { HeroSection } from './components/sections/HeroSection';
+import { AboutSection } from './components/sections/AboutSection';
+import { SkillsSection } from './components/sections/SkillsSection';
+import { ProjectsSection } from './components/sections/ProjectsSection';
+import { EducationSection } from './components/sections/EducationSection';
+import { ContactSection } from './components/sections/ContactSection';
+import { SiteFooter } from './components/layout/SiteFooter';
+import { ResumeModal } from './components/modals/ResumeModal';
 import { portfolioData } from './data/portfolio';
 
 export const App: React.FC = () => {
@@ -16,23 +16,23 @@ export const App: React.FC = () => {
   return (
     <div className="min-h-screen bg-[#0B0F17] text-[#F1F5F9] flex flex-col font-sans selection:bg-[#38BDF8]/20 selection:text-[#38BDF8]">
       {/* Sticky Navigation */}
-      <Navbar onOpenCv={() => setIsCvOpen(true)} />
+      <SiteHeader onOpenCv={() => setIsCvOpen(true)} />
 
       {/* Main Content Sections */}
       <main className="flex-1">
-        <Hero onOpenCv={() => setIsCvOpen(true)} />
-        <About onOpenCv={() => setIsCvOpen(true)} />
-        <Skills />
-        <Projects />
-        <Education />
-        <Contact onOpenCv={() => setIsCvOpen(true)} />
+        <HeroSection onOpenCv={() => setIsCvOpen(true)} />
+        <AboutSection onOpenCv={() => setIsCvOpen(true)} />
+        <SkillsSection />
+        <ProjectsSection />
+        <EducationSection />
+        <ContactSection onOpenCv={() => setIsCvOpen(true)} />
       </main>
 
-      {/* Footer */}
-      <Footer />
+      {/* SiteFooter */}
+      <SiteFooter />
 
       {/* PDF Resume Viewer Modal */}
-      <CvModal
+      <ResumeModal
         isOpen={isCvOpen}
         onClose={() => setIsCvOpen(false)}
         cvUrl={portfolioData.personal.cvUrl}

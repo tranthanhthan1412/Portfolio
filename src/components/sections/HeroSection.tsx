@@ -1,13 +1,13 @@
 import React from 'react';
-import { ArrowDown, FileText, Terminal, Sparkles, Mail, CheckCircle2 } from 'lucide-react';
-import { portfolioData } from '../data/portfolio';
-import { GithubIcon } from './Icons';
+import { ArrowDown, FileText, Terminal, Sparkles, Mail } from 'lucide-react';
+import { portfolioData } from '../../data/portfolio';
+import { GithubIcon } from '../SocialIcons';
 
-interface HeroProps {
+interface HeroSectionProps {
   onOpenCv?: () => void;
 }
 
-export const Hero: React.FC<HeroProps> = ({ onOpenCv }) => {
+export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenCv }) => {
   const { personal, social } = portfolioData;
 
   const handleCvClick = (e: React.MouseEvent) => {
@@ -139,7 +139,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenCv }) => {
                 {/* Avatar Portrait Photo Frame */}
                 <div className="relative rounded-xl overflow-hidden border border-[#1E293B] group">
                   <img
-                    src={personal.avatarUrl || '/assets/avt2.jpg'}
+                    src={personal.avatarUrl || '/assets/profile.jpg'}
                     alt={personal.fullName}
                     className="w-full aspect-square object-cover object-center transform group-hover:scale-105 transition-transform duration-500"
                   />

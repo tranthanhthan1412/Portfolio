@@ -1,8 +1,8 @@
 import React from 'react';
 import { GraduationCap, Award, BookOpen, CheckCircle } from 'lucide-react';
-import { portfolioData } from '../data/portfolio';
+import { portfolioData } from '../../data/portfolio';
 
-export const Education: React.FC = () => {
+export const EducationSection: React.FC = () => {
   const { education } = portfolioData;
 
   return (
@@ -22,7 +22,7 @@ export const Education: React.FC = () => {
           </p>
         </div>
 
-        {/* Education Highlight Card */}
+        {/* EducationSection Highlight Card */}
         <div className="rounded-2xl bg-[#131B2A] border border-[#1E293B] p-6 sm:p-8 hover:border-[#38BDF8]/40 transition-all duration-300">
           <div className="flex flex-col md:flex-row md:items-start justify-between gap-6">
             <div className="flex items-start gap-4">

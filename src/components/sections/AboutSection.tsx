@@ -1,12 +1,12 @@
 import React from 'react';
 import { User, MapPin, Music, HeartHandshake, Compass, GraduationCap, FileText } from 'lucide-react';
-import { portfolioData } from '../data/portfolio';
+import { portfolioData } from '../../data/portfolio';
 
-interface AboutProps {
+interface AboutSectionProps {
   onOpenCv?: () => void;
 }
 
-export const About: React.FC<AboutProps> = ({ onOpenCv }) => {
+export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenCv }) => {
   const { personal, education } = portfolioData;
 
   return (
@@ -53,7 +53,7 @@ export const About: React.FC<AboutProps> = ({ onOpenCv }) => {
                     className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#0B0F17] hover:bg-[#1E293B] border border-[#38BDF8]/40 hover:border-[#38BDF8] text-[#38BDF8] text-xs font-semibold transition-all"
                   >
                     <FileText size={15} />
-                    <span>Xem hồ sơ ứng tuyển chi tiết (CV_Resume.pdf)</span>
+                    <span>Xem hồ sơ ứng tuyển chi tiết (PDF)</span>
                   </a>
                 </div>
               )}
@@ -62,7 +62,7 @@ export const About: React.FC<AboutProps> = ({ onOpenCv }) => {
 
           {/* Quick Info Grid */}
           <div className="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
-            {/* Education Card */}
+            {/* EducationSection Card */}
             <div className="p-5 rounded-xl bg-[#131B2A] border border-[#1E293B] hover:border-[#38BDF8]/40 transition-colors">
               <div className="flex items-start gap-3">
                 <div className="p-2.5 rounded-lg bg-[#0B0F17] text-[#38BDF8] border border-[#1E293B]">

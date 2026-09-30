@@ -1,13 +1,13 @@
 import React from 'react';
 import { Mail, Phone, Send, ArrowUpRight, FileText } from 'lucide-react';
-import { portfolioData } from '../data/portfolio';
-import { GithubIcon, LinkedinIcon } from './Icons';
+import { portfolioData } from '../../data/portfolio';
+import { GithubIcon, LinkedinIcon } from '../SocialIcons';
 
-interface ContactProps {
+interface ContactSectionProps {
   onOpenCv?: () => void;
 }
 
-export const Contact: React.FC<ContactProps> = ({ onOpenCv }) => {
+export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenCv }) => {
   const { personal, social } = portfolioData;
 
   // Filter out any contact links that are empty
@@ -30,7 +30,7 @@ export const Contact: React.FC<ContactProps> = ({ onOpenCv }) => {
     },
     {
       label: 'Hồ sơ CV (PDF)',
-      value: 'CV_Resume.pdf (Xem & Tải)',
+      value: 'CV ứng tuyển (Xem & Tải)',
       href: personal.cvUrl,
       icon: FileText,
       enabled: Boolean(personal.cvUrl && personal.cvUrl.trim() !== ''),
@@ -76,7 +76,7 @@ export const Contact: React.FC<ContactProps> = ({ onOpenCv }) => {
               <strong className="text-white font-semibold">{personal.role}</strong>. Nếu quý anh/chị nhà tuyển dụng hoặc doanh nghiệp cảm thấy năng lực và tinh thần học hỏi của mình phù hợp với dự án, rất mong nhận được cơ hội trao đổi!
             </p>
 
-            {/* Verified Contact Methods */}
+            {/* Verified ContactSection Methods */}
             <div className="pt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
               {contactItems.map((item) => {
                 const Icon = item.icon;

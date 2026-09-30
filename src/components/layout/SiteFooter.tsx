@@ -1,8 +1,8 @@
 import React from 'react';
 import { ArrowUp, Code2 } from 'lucide-react';
-import { portfolioData } from '../data/portfolio';
+import { portfolioData } from '../../data/portfolio';
 
-export const Footer: React.FC = () => {
+export const SiteFooter: React.FC = () => {
   const currentYear = new Date().getFullYear();
 
   const scrollToTop = () => {

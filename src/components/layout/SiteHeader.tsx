@@ -1,12 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, Code2, FileText } from 'lucide-react';
-import { portfolioData } from '../data/portfolio';
+import { portfolioData } from '../../data/portfolio';
 
-interface NavbarProps {
+interface SiteHeaderProps {
   onOpenCv?: () => void;
 }
 
-export const Navbar: React.FC<NavbarProps> = ({ onOpenCv }) => {
+export const SiteHeader: React.FC<SiteHeaderProps> = ({ onOpenCv }) => {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 

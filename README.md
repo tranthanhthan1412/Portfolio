@@ -13,7 +13,7 @@ npm ci
 npm run dev
 ```
 
-Mở địa chỉ do Vite hiển thị trong terminal (mặc định `http://localhost:5173`).
+Mở địa chỉ do Vite hiển thị trong terminal (mặc định `http://localhost:5173/Portfolio/`).
 
 ```bash
 npm run build    # Kiểm tra TypeScript và tạo bản build trong dist/
@@ -52,13 +52,17 @@ Component và tệp TSX dùng PascalCase; thư mục và tài nguyên tĩnh dùn
 ## Cập nhật nội dung
 
 - Sửa thông tin cá nhân, liên hệ, kỹ năng, học vấn và dự án tại [`src/data/portfolio.ts`](src/data/portfolio.ts).
-- Thay ảnh và CV trong `public/assets/`; cập nhật `personal.avatarUrl` và `personal.cvUrl` nếu đổi tên tệp. Đường dẫn công khai bắt đầu bằng `/assets/`.
+- Thay ảnh và CV trong `public/assets/`; cập nhật `personal.avatarUrl` và `personal.cvUrl` nếu đổi tên tệp. Ghép đường dẫn `assets/...` với `import.meta.env.BASE_URL` để hoạt động đúng dưới `/Portfolio/`.
 - Để `cvUrl`, email, LinkedIn hoặc số điện thoại trống nếu muốn ẩn liên kết tương ứng.
 - Thêm dự án vào mảng `projects`, theo kiểu `Project` trong [`src/types/portfolio.ts`](src/types/portfolio.ts). Chỉ điền `liveDemoUrl` khi có bản demo.
 - Sửa tiêu đề, mô tả và metadata chia sẻ tại `index.html`.
 
 ## Triển khai
 
-Chạy `npm run build` và triển khai thư mục `dist/` lên dịch vụ lưu trữ website tĩnh. Với Vercel, chọn preset **Vite**, build command **`npm run build`**, output directory **`dist`**.
+Website: https://tranthanhthan1412.github.io/Portfolio/
+
+Trong repository GitHub, chọn **Settings → Pages → Build and deployment → Source → GitHub Actions**. Workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) tự cài dependency, build và deploy thư mục `dist/` mỗi khi push lên `main`. Có thể chạy lại bằng **Actions → Deploy portfolio to GitHub Pages → Run workflow**.
+
+Vite được cấu hình `base: '/Portfolio/'` trong `vite.config.ts`. Khi đổi tên repository hoặc chuyển sang host ở đường dẫn gốc, cập nhật `base` tương ứng. Xem [hướng dẫn GitHub Pages của Vite](https://vite.dev/guide/static-deploy.html#github-pages).
 
 `node_modules/`, `dist/` và cache TypeScript là các tệp sinh tự động, không đưa vào Git. Cache TypeScript được lưu trong `node_modules/.cache/` để giữ thư mục gốc gọn gàng.

@@ -139,7 +139,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenCv }) => {
                 {/* Avatar Portrait Photo Frame */}
                 <div className="relative rounded-xl overflow-hidden border border-[#1E293B] group">
                   <img
-                    src={personal.avatarUrl || '/assets/profile.jpg'}
+                    src={personal.avatarUrl || `${import.meta.env.BASE_URL}assets/profile.jpg`}
                     alt={personal.fullName}
                     className="w-full aspect-square object-cover object-center transform group-hover:scale-105 transition-transform duration-500"
                   />

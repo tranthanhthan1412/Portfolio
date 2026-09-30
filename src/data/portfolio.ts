@@ -11,9 +11,9 @@ export const portfolioData: PortfolioData = {
     hometown: 'Bà Rịa – Vũng Tàu',
     personality: 'Hòa đồng, hoạt bát, cầu thị',
     hobbies: ['Âm nhạc', 'Chơi đàn guitar', 'Tìm hiểu kiến trúc web'],
-    avatarUrl: '/assets/profile.jpg',
+    avatarUrl: `${import.meta.env.BASE_URL}assets/profile.jpg`,
     // Đường dẫn CV: Nút "Xem CV" chỉ hiển thị khi có đường dẫn hợp lệ. Để trống "" nếu muốn ẩn.
-    cvUrl: '/assets/tran-thanh-thang-resume.pdf',
+    cvUrl: `${import.meta.env.BASE_URL}assets/tran-thanh-thang-resume.pdf`,
   },
 
   education: {
